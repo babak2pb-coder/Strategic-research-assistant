@@ -1,10 +1,11 @@
 
-            
-import requests
 import json
 import os
 
+from extract_article import extract_article
 from bs4 import BeautifulSoup
+import requests
+
 from urllib.parse import urljoin, urlparse, urldefrag
 
 
@@ -15,6 +16,7 @@ SOURCES = {
 }
 
 HISTORY_FILE = "articles_history.json"
+MAX_ARTICLES_PER_SOURCE = 3
 
 
 def load_history():
@@ -25,18 +27,13 @@ def load_history():
         with open(HISTORY_FILE, "r", encoding="utf-8") as file:
             return json.load(file)
     except (json.JSONDecodeError, OSError):
-        print("Warning: Could not read article history.")
+        print("Warning: Could not read history.")
         return {}
 
 
 def save_history(history):
     with open(HISTORY_FILE, "w", encoding="utf-8") as file:
-        json.dump(
-            history,
-            file,
-            ensure_ascii=False,
-            indent=2
-        )
+        json.dump(history, file, ensure_ascii=False, indent=2)
 
 
 def normalize_url(url):
@@ -52,54 +49,43 @@ def normalize_url(url):
 def fetch_articles(source_name, url):
     print(f"\nChecking {source_name}...")
 
-    headers = {
-        "User-Agent": "Mozilla/5.0"
-    }
-
     try:
         response = requests.get(
             url,
-            headers=headers,
+            headers={"User-Agent": "Mozilla/5.0"},
             timeout=30
         )
 
         response.raise_for_status()
 
-        soup = BeautifulSoup(
-            response.text,
-            "html.parser"
-        )
+        soup = BeautifulSoup(response.text, "html.parser")
 
         articles = {}
+
         base_domain = urlparse(url).netloc.replace("www.", "")
 
         excluded_paths = (
-            "/about",
-            "/contact",
-            "/subscribe",
-            "/privacy",
-            "/search",
-            "/authors",
-            "/author",
-            "/category",
-            "/tag",
-            "/topics"
+            "/about", "/contact", "/subscribe",
+            "/privacy", "/search", "/authors",
+            "/author", "/category", "/tag", "/topics"
         )
 
         for link in soup.find_all("a", href=True):
-            title = link.get_text(" ", strip=True)
-            article_url = urljoin(url, link["href"])
 
-            article_url = normalize_url(article_url)
+            title = link.get_text(" ", strip=True)
+            article_url = normalize_url(
+                urljoin(url, link["href"])
+            )
+
             parsed = urlparse(article_url)
 
-            article_domain = parsed.netloc.replace("www.", "")
+            domain = parsed.netloc.replace("www.", "")
             path = parsed.path.lower()
 
             if not title or len(title) < 25:
                 continue
 
-            if article_domain != base_domain:
+            if domain != base_domain:
                 continue
 
             if not path or path == "/":
@@ -109,8 +95,8 @@ def fetch_articles(source_name, url):
                 continue
 
             if path.endswith((
-                ".jpg", ".jpeg", ".png",
-                ".pdf", ".gif", ".css", ".js"
+                ".jpg", ".jpeg", ".png", ".pdf",
+                ".gif", ".css", ".js"
             )):
                 continue
 
@@ -127,68 +113,118 @@ def fetch_articles(source_name, url):
         return result
 
     except requests.RequestException as error:
-        print(f"Error checking {source_name}: {error}")
+        print(f"Collection error: {error}")
         return []
 
 
+def process_article(article, history):
+
+    url = article["url"]
+
+    print("\n--------------------------------")
+    print("Processing:", article["title"])
+    print("Source:", article["source"])
+
+    result = extract_article(url)
+
+    text = result.get("text")
+
+    if not text:
+        print("Extraction failed.")
+        print("Article will be retried later.")
+        return False
+
+    available_words = result.get("available_words", 0)
+
+    if available_words <= 0:
+        print("No usable article text.")
+        return False
+
+    # Store metadata only.
+    # Never store the article text here.
+
+    history[url] = {
+        "source": article["source"],
+        "title": result.get("title") or article["title"],
+        "url": url,
+        "author": result.get("author"),
+        "date": result.get("date"),
+        "available_words": available_words,
+        "total_words": None,
+        "access_status": "partial_or_unverified"
+    }
+
+    print("Available words:", available_words)
+    print("Total article words: Unknown")
+    print("Access status: Partial or unverified")
+    print("Article text was not saved.")
+
+    return True
+
+
 def main():
+
     history = load_history()
 
     total_found = 0
-    total_new = 0
-    total_duplicates = 0
+    total_previous = 0
+    total_processed = 0
+    total_failed = 0
 
-    new_articles = []
+    for source_name, source_url in SOURCES.items():
 
-    for source_name, url in SOURCES.items():
-
-        articles = fetch_articles(source_name, url)
-
-        source_new = 0
-        source_duplicates = 0
+        articles = fetch_articles(source_name, source_url)
 
         total_found += len(articles)
 
-        for article in articles:
+        new_articles = [
+            article for article in articles
+            if article["url"] not in history
+        ]
 
-            article_url = article["url"]
+        previous = len(articles) - len(new_articles)
+        total_previous += previous
 
-            if article_url in history:
-                source_duplicates += 1
-                continue
+        selected = new_articles[:MAX_ARTICLES_PER_SOURCE]
 
-            history[article_url] = article
+        print(f"\n========== {source_name} ==========")
+        print("Found:", len(articles))
+        print("Previously processed:", previous)
+        print("New candidates:", len(new_articles))
+        print("Selected for extraction:", len(selected))
 
-            new_articles.append(article)
-            source_new += 1
+        source_processed = 0
+        source_failed = 0
 
-        total_new += source_new
-        total_duplicates += source_duplicates
+        for article in selected:
 
-        print(f"\nReport: {source_name}")
-        print(f"Found: {len(articles)}")
-        print(f"New: {source_new}")
-        print(f"Previously collected: {source_duplicates}")
+            success = process_article(article, history)
+
+            if success:
+                source_processed += 1
+            else:
+                source_failed += 1
+
+            save_history(history)
+
+        total_processed += source_processed
+        total_failed += source_failed
+
+        print("\nSource summary:")
+        print("Processed:", source_processed)
+        print("Failed:", source_failed)
 
     save_history(history)
 
     print("\n========== FINAL REPORT ==========")
-    print(f"Total found: {total_found}")
-    print(f"New articles: {total_new}")
-    print(f"Previously collected: {total_duplicates}")
-    print(f"Total in history: {len(history)}")
+    print("Total links found:", total_found)
+    print("Previously processed:", total_previous)
+    print("Successfully extracted:", total_processed)
+    print("Extraction failures:", total_failed)
+    print("Articles in history:", len(history))
 
-    print("\n========== NEW ARTICLES ==========")
-
-    for article in new_articles:
-        print("\nSource:", article["source"])
-        print("Title:", article["title"])
-        print("URL:", article["url"])
-
-    print("\nArticle collection completed.")
+    print("\nArticle extraction completed.")
 
 
 if __name__ == "__main__":
     main()
-        
-                    
