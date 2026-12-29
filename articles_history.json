@@ -1,18 +1,33 @@
 {
   "https://www.foreignaffairs.com/group-subscriptions": {
     "source": "Foreign Affairs",
-    "title": "Institutional Subscriptions",
-    "url": "https://www.foreignaffairs.com/group-subscriptions"
+    "title": "Group Subscriptions",
+    "url": "https://www.foreignaffairs.com/group-subscriptions",
+    "author": null,
+    "date": "2026-08-05",
+    "available_words": 363,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://www.foreignaffairs.com/cuba/how-lose-latin-america": {
     "source": "Foreign Affairs",
-    "title": "Trump’s Self-Defeating War on Cuba",
-    "url": "https://www.foreignaffairs.com/cuba/how-lose-latin-america"
+    "title": "How to Lose Latin America",
+    "url": "https://www.foreignaffairs.com/cuba/how-lose-latin-america",
+    "author": "Oliver Stuenkel",
+    "date": "2026-12-29",
+    "available_words": 2064,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://www.foreignaffairs.com/mexico/mexico-alone": {
     "source": "Foreign Affairs",
-    "title": "Sheinbaum’s Foreign Policy Is Holding the Country Back",
-    "url": "https://www.foreignaffairs.com/mexico/mexico-alone"
+    "title": "Mexico Alone",
+    "url": "https://www.foreignaffairs.com/mexico/mexico-alone",
+    "author": "Shannon K O’Neil",
+    "date": "2026-12-29",
+    "available_words": 3066,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga": {
     "source": "Foreign Affairs",
@@ -227,17 +242,32 @@
   "https://foreignpolicy.com/2026/12/18/un-secretary-general-race-deadlock-vote-guterres-successor": {
     "source": "Foreign Policy",
     "title": "What Happens If the U.N. Doesn’t Pick a Secretary-General?",
-    "url": "https://foreignpolicy.com/2026/12/18/un-secretary-general-race-deadlock-vote-guterres-successor"
+    "url": "https://foreignpolicy.com/2026/12/18/un-secretary-general-race-deadlock-vote-guterres-successor",
+    "author": "Suzanne Nossel; Minh-Thu Pham",
+    "date": "2026-12-18",
+    "available_words": 1878,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://foreignpolicy.com/gift-subscriptions": {
     "source": "Foreign Policy",
-    "title": "Give a gift: 50% off Give a gift: 50% off",
-    "url": "https://foreignpolicy.com/gift-subscriptions"
+    "title": "Gift Subscriptions",
+    "url": "https://foreignpolicy.com/gift-subscriptions",
+    "author": null,
+    "date": "2018-12-18",
+    "available_words": 647,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://foreignpolicy.com/projects/iran-israel-conflict-news-nuclear-sites-proxies": {
     "source": "Foreign Policy",
-    "title": "Crisis in the Middle East",
-    "url": "https://foreignpolicy.com/projects/iran-israel-conflict-news-nuclear-sites-proxies"
+    "title": "Iran War",
+    "url": "https://foreignpolicy.com/projects/iran-israel-conflict-news-nuclear-sites-proxies",
+    "author": "FP Contributors",
+    "date": "2025-06-13",
+    "available_words": 42,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://foreignpolicy.com/live/ian-bremmer-top-risks-of-2027": {
     "source": "Foreign Policy",
