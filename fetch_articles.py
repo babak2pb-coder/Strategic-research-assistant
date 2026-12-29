@@ -178,9 +178,12 @@ def main():
         total_found += len(articles)
 
         new_articles = [
-            article for article in articles
-            if article["url"] not in history
-        ]
+    article for article in articles
+    if (
+        article["url"] not in history
+        or not history[article["url"]].get("access_status")
+    )
+]
 
         previous = len(articles) - len(new_articles)
         total_previous += previous
