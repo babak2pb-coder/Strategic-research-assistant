@@ -31,18 +31,33 @@
   },
   "https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga": {
     "source": "Foreign Affairs",
-    "title": "A Conversation With Ricardo Zuniga",
-    "url": "https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga"
+    "title": "Trump Has No Plan for Cuba",
+    "url": "https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga",
+    "author": null,
+    "date": "2026-12-28",
+    "available_words": 2074,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://www.foreignaffairs.com/responses/indian-democracy-crisis": {
     "source": "Foreign Affairs",
-    "title": "Debating the State of the Country’s Institutions",
-    "url": "https://www.foreignaffairs.com/responses/indian-democracy-crisis"
+    "title": "Is Indian Democracy in Crisis?",
+    "url": "https://www.foreignaffairs.com/responses/indian-democracy-crisis",
+    "author": "Vinay Kwatra; Pratap Bhanu Mehta",
+    "date": "2026-12-29",
+    "available_words": 1287,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://www.foreignaffairs.com/united-states/dangers-lame-duck-trump": {
     "source": "Foreign Affairs",
-    "title": "How Far Will He Go to Make Peace—and War?",
-    "url": "https://www.foreignaffairs.com/united-states/dangers-lame-duck-trump"
+    "title": "The Dangers of a Lame-Duck Trump",
+    "url": "https://www.foreignaffairs.com/united-states/dangers-lame-duck-trump",
+    "author": "Daniel W Drezner; Elizabeth N Saunders",
+    "date": "2026-11-04",
+    "available_words": 1938,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://www.foreignaffairs.com/cuba/day-after-cuba": {
     "source": "Foreign Affairs",
@@ -272,17 +287,32 @@
   "https://foreignpolicy.com/live/ian-bremmer-top-risks-of-2027": {
     "source": "Foreign Policy",
     "title": "The Biggest Risks of 2027",
-    "url": "https://foreignpolicy.com/live/ian-bremmer-top-risks-of-2027"
+    "url": "https://foreignpolicy.com/live/ian-bremmer-top-risks-of-2027",
+    "author": "Dana Sherne",
+    "date": "2026-12-29",
+    "available_words": 263,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://foreignpolicy.com/video/2026/12/18/why-high-gdp-doesnt-always-equal-high-consumer-sentiment": {
     "source": "Foreign Policy",
     "title": "Why high GDP doesn’t always equal high consumer sentiment",
-    "url": "https://foreignpolicy.com/video/2026/12/18/why-high-gdp-doesnt-always-equal-high-consumer-sentiment"
+    "url": "https://foreignpolicy.com/video/2026/12/18/why-high-gdp-doesnt-always-equal-high-consumer-sentiment",
+    "author": "Kyla Scanlon",
+    "date": "2026-12-18",
+    "available_words": 20,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://foreignpolicy.com/video/2026/12/17/the-g-20-has-become-the-trump-show": {
     "source": "Foreign Policy",
     "title": "The G-20 has become the Trump show",
-    "url": "https://foreignpolicy.com/video/2026/12/17/the-g-20-has-become-the-trump-show"
+    "url": "https://foreignpolicy.com/video/2026/12/17/the-g-20-has-become-the-trump-show",
+    "author": "Ravi Agrawal",
+    "date": "2026-12-17",
+    "available_words": 20,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://foreignpolicy.com/podcasts/ones-and-tooze": {
     "source": "Foreign Policy",
