@@ -111,8 +111,13 @@
   },
   "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd": {
     "source": "Foreign Affairs",
-    "title": "How Global Rupture Supercharged Xi Jinping’s Ambition",
-    "url": "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd"
+    "title": "China’s New World Order",
+    "url": "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd",
+    "author": "Kevin Rudd",
+    "date": "2026-12-15",
+    "available_words": 6647,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://www.foreignaffairs.com/united-states/after-populist-economics-clausing": {
     "source": "Foreign Affairs",
@@ -316,18 +321,33 @@
   },
   "https://foreignpolicy.com/podcasts/ones-and-tooze": {
     "source": "Foreign Policy",
-    "title": "Illustration with Adam Tooze headshot on a green background with the text Ones & Tooze Ones and Tooze",
-    "url": "https://foreignpolicy.com/podcasts/ones-and-tooze"
+    "title": "Ones and Tooze",
+    "url": "https://foreignpolicy.com/podcasts/ones-and-tooze",
+    "author": "Claudia Teti",
+    "date": "2026-08-28",
+    "available_words": 86,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://foreignpolicy.com/podcasts/ispy": {
     "source": "Foreign Policy",
-    "title": "Illustration with a male spy headshot and the text I Spy I Spy",
-    "url": "https://foreignpolicy.com/podcasts/ispy"
+    "title": "I Spy - An FP Podcast",
+    "url": "https://foreignpolicy.com/podcasts/ispy",
+    "author": "Claudia Teti",
+    "date": "2022-06-29",
+    "available_words": 5846,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://foreignpolicy.com/podcasts/foreign-policy-live": {
     "source": "Foreign Policy",
-    "title": "FP Live podcast logo Foreign Policy Live",
-    "url": "https://foreignpolicy.com/podcasts/foreign-policy-live"
+    "title": "Foreign Policy Live",
+    "url": "https://foreignpolicy.com/podcasts/foreign-policy-live",
+    "author": "Claudia Teti",
+    "date": "2026-12-30",
+    "available_words": 245,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://foreignpolicy.com/projects/critical-minerals-trump-resource-competition": {
     "source": "Foreign Policy",
@@ -833,5 +853,25 @@
     "source": "INSS",
     "title": "Czech Deputy PM and Foreign Minister Visited INSS Mr. Petr Macinka visited the INSS and attended a special conference discussing the annual NATO summit July 14, 2026",
     "url": "https://www.inss.org.il/czech-republic"
+  },
+  "https://www.foreignaffairs.com/russia/imagining-other-russias": {
+    "source": "Foreign Affairs",
+    "title": "Imagining Other Russias",
+    "url": "https://www.foreignaffairs.com/russia/imagining-other-russias",
+    "author": "Greg Yudin",
+    "date": "2026-12-31",
+    "available_words": 2375,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
+  },
+  "https://www.foreignaffairs.com/united-states/ai-accidents-waiting-happen": {
+    "source": "Foreign Affairs",
+    "title": "The AI Accidents Waiting to Happen",
+    "url": "https://www.foreignaffairs.com/united-states/ai-accidents-waiting-happen",
+    "author": "Scott D Sagan",
+    "date": "2026-12-30",
+    "available_words": 3355,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   }
 }
