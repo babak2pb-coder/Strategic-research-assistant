@@ -121,13 +121,23 @@
   },
   "https://www.foreignaffairs.com/united-states/after-populist-economics-clausing": {
     "source": "Foreign Affairs",
-    "title": "The Case for a New Consensus",
-    "url": "https://www.foreignaffairs.com/united-states/after-populist-economics-clausing"
+    "title": "After Populist Economics",
+    "url": "https://www.foreignaffairs.com/united-states/after-populist-economics-clausing",
+    "author": "Kimberly Clausing",
+    "date": "2026-12-15",
+    "available_words": 4244,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://www.foreignaffairs.com/iran/paradox-iranian-power-sadjadpour": {
     "source": "Foreign Affairs",
-    "title": "Why the Islamic Republic Can’t Make Peace",
-    "url": "https://www.foreignaffairs.com/iran/paradox-iranian-power-sadjadpour"
+    "title": "The Paradox of Iranian Power",
+    "url": "https://www.foreignaffairs.com/iran/paradox-iranian-power-sadjadpour",
+    "author": "Karim Sadjadpour",
+    "date": "2026-11-24",
+    "available_words": 4632,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://www.foreignaffairs.com/united-states/after-american-primacy": {
     "source": "Foreign Affairs",
@@ -352,12 +362,22 @@
   "https://foreignpolicy.com/projects/critical-minerals-trump-resource-competition": {
     "source": "Foreign Policy",
     "title": "The Scramble for Critical Minerals",
-    "url": "https://foreignpolicy.com/projects/critical-minerals-trump-resource-competition"
+    "url": "https://foreignpolicy.com/projects/critical-minerals-trump-resource-competition",
+    "author": "FP Staff",
+    "date": "2027-01-01",
+    "available_words": 111,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://foreignpolicy.com/do-not-sell-or-share-my-personal-information": {
     "source": "Foreign Policy",
-    "title": "Do Not Sell My Personal Information",
-    "url": "https://foreignpolicy.com/do-not-sell-or-share-my-personal-information"
+    "title": "Do Not Sell or Share My Personal Information",
+    "url": "https://foreignpolicy.com/do-not-sell-or-share-my-personal-information",
+    "author": null,
+    "date": "2025-09-29",
+    "available_words": 8,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://foreignpolicy.com/2026/06/30/cuba-us-blockade-sanctions-trump-humanitarian-crisis": {
     "source": "Foreign Policy",
@@ -871,6 +891,26 @@
     "author": "Scott D Sagan",
     "date": "2026-12-30",
     "available_words": 3355,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
+  },
+  "https://www.foreignaffairs.com/brazil/new-lula": {
+    "source": "Foreign Affairs",
+    "title": "A New Lula?",
+    "url": "https://www.foreignaffairs.com/brazil/new-lula",
+    "author": "Brian Winter",
+    "date": "2027-01-01",
+    "available_words": 2288,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
+  },
+  "https://foreignpolicy.com/2026/12/30/trump-us-cuba-strikes-rubio-american-decline": {
+    "source": "Foreign Policy",
+    "title": "With Its Cuba Strikes, the U.S. Is Hastening Its Own Decline",
+    "url": "https://foreignpolicy.com/2026/12/30/trump-us-cuba-strikes-rubio-american-decline",
+    "author": "Howard W French",
+    "date": "2026-12-30",
+    "available_words": 1862,
     "total_words": null,
     "access_status": "partial_or_unverified"
   }
