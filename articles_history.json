@@ -141,8 +141,13 @@
   },
   "https://www.foreignaffairs.com/united-states/after-american-primacy": {
     "source": "Foreign Affairs",
-    "title": "Why Democrats Can No Longer Put Off a Foreign Policy Revolution",
-    "url": "https://www.foreignaffairs.com/united-states/after-american-primacy"
+    "title": "After American Primacy",
+    "url": "https://www.foreignaffairs.com/united-states/after-american-primacy",
+    "author": "Ben Rhodes",
+    "date": "2026-12-02",
+    "available_words": 4994,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://www.foreignaffairs.com/china/real-threat-chinese-car-dominance": {
     "source": "Foreign Affairs",
@@ -392,7 +397,12 @@
   "https://foreignpolicy.com/2026/12/28/united-states-trump-cuba-military-strike-protectorate-drones-havana": {
     "source": "Foreign Policy",
     "title": "What Trump Really Wants From Cuba",
-    "url": "https://foreignpolicy.com/2026/12/28/united-states-trump-cuba-military-strike-protectorate-drones-havana"
+    "url": "https://foreignpolicy.com/2026/12/28/united-states-trump-cuba-military-strike-protectorate-drones-havana",
+    "author": "Jennifer Kavanagh",
+    "date": "2026-12-28",
+    "available_words": 1801,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
   },
   "https://foreignpolicy.com/2026/12/29/trump-united-states-cuba-strike-drones-rubio-vance-republicans": {
     "source": "Foreign Policy",
@@ -911,6 +921,46 @@
     "author": "Howard W French",
     "date": "2026-12-30",
     "available_words": 1862,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
+  },
+  "https://www.foreignaffairs.com/iran/irans-theory-victory": {
+    "source": "Foreign Affairs",
+    "title": "Iran’s Theory of Victory",
+    "url": "https://www.foreignaffairs.com/iran/irans-theory-victory",
+    "author": "Narges Bajoghli; Vali Nasr",
+    "date": "2026-10-09",
+    "available_words": 2403,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
+  },
+  "https://www.foreignaffairs.com/iran/new-forever-war-america-ali-vaez": {
+    "source": "Foreign Affairs",
+    "title": "The New Forever War",
+    "url": "https://www.foreignaffairs.com/iran/new-forever-war-america-ali-vaez",
+    "author": "Ali Vaez",
+    "date": "2026-09-29",
+    "available_words": 3043,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
+  },
+  "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states": {
+    "source": "Foreign Policy",
+    "title": "Trump Can Still Strike a Deal With Cuba",
+    "url": "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states",
+    "author": "William M LeoGrande; Peter Kornbluh",
+    "date": "2026-12-30",
+    "available_words": 1806,
+    "total_words": null,
+    "access_status": "partial_or_unverified"
+  },
+  "https://foreignpolicy.com/2026/12/31/top-world-elections-2027-france-argentina-nigeria-italy-el-salvador-kenya": {
+    "source": "Foreign Policy",
+    "title": "Elections to Watch in 2027",
+    "url": "https://foreignpolicy.com/2026/12/31/top-world-elections-2027-france-argentina-nigeria-italy-el-salvador-kenya",
+    "author": "Allison Meakem",
+    "date": "2026-12-31",
+    "available_words": 5311,
     "total_words": null,
     "access_status": "partial_or_unverified"
   }
